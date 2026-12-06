@@ -60,7 +60,7 @@ function resetBoard() {
 
 (function suffle() {
     cards.forEach(card => {
-        let randomPos = Math.floor(Math.random() * 12);
+        let randomPos = Math.floor(Math.random() * 16);
         card.style.order = randomPos;
     })
 })();
